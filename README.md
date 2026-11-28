@@ -98,6 +98,15 @@ whiskers and feet. The micro:bit slides into the front and the batteries hide in
 
 > These are plain links, not affiliate links. We don't earn anything if you buy.
 
+### We printed it and tested it
+
+Bitty's body was printed on our Bambu Lab P1S in white PLA, and the micro:bit and batteries
+went in on the first try.
+
+| Printing (the printer's own camera, sped up) | Fresh off the printer | Sliding the micro:bit in |
+|---|---|---|
+| ![The printer camera: the white cat body growing layer by layer on the print bed](docs/images/printing.gif) | ![The printed white cat body held in two hands, showing the ears and the front grooves](docs/images/printed-body.jpg) | ![Seen from above: two hands sliding the micro:bit into the printed body](docs/images/assembling.jpg) |
+
 ### The files
 
 | File | What it is |
@@ -263,7 +272,7 @@ that the micro:bit and battery holder fit. It needs Python 3 with `numpy` and `m
   Claude, with a grown-up helping. The cat body was designed by the AI from the kid's
   request.
 - **Illustrations** in this README: made with Codex's image generator, in the crayon style
-  of the video. The photo and the GIF are from the video.
+  of the video. The photos and GIFs are real, from the video shoot.
 - **MakeCode** is made by Microsoft. *micro:bit is a trademark of the Micro:bit Educational
   Foundation. Other product names belong to their owners. We're not sponsored by any of
   them.*
