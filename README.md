@@ -7,7 +7,7 @@ Bitty's lights are its face. Pet its head and it purrs. Shake it and it hisses. 
 boings around the screen. Lay it down flat and it yawns and falls asleep. Then the AI
 designed a cat body for it too, and we 3D printed it.
 
-### ⬇️ [Download Bitty's program](https://github.com/littlevibecoders/microbit-pet-cat/releases/latest/download/bitty.hex) · 🖨️ [The 3D files](3d-print/) (also [on MakerWorld](https://makerworld.com/en/models/3702515-bitty-micro-bit-v2-pet-cat-body-free-code)) · 📺 Video coming soon
+### ⬇️ [Download Bitty's program](https://github.com/littlevibecoders/microbit-pet-cat/releases/latest/download/bitty.hex) · 🖨️ [The 3D files](3d-print/) (also [on MakerWorld](https://makerworld.com/en/models/3702515-bitty-micro-bit-v2-pet-cat-body-free-code)) · 📺 [Watch the video](https://youtu.be/kGbiXrkjl-k)
 
 ![A crayon drawing of a micro:bit dressed as a white cat with pointy ears, showing a red heart, next to the words "I vibe-coded a robot pet cat just by talking to AI"](docs/images/hero.jpg)
 
@@ -33,7 +33,7 @@ designed a cat body for it too, and we 3D printed it.
 
 ## What's in the video
 
-📺 **The video is coming soon.** We'll put the link here.
+📺 **[Watch the video on YouTube](https://youtu.be/kGbiXrkjl-k)** (7½ minutes).
 
 1. **Unboxing the micro:bit.** What every part does: 25 lights, 2 buttons, a touch sensor,
    a speaker and a microphone.
