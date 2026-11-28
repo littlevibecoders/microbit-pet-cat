@@ -7,7 +7,7 @@ Bitty's lights are its face. Pet its head and it purrs. Shake it and it hisses. 
 boings around the screen. Lay it down flat and it yawns and falls asleep. Then the AI
 designed a cat body for it too, and we 3D printed it.
 
-### ⬇️ [Download Bitty's program](https://github.com/littlevibecoders/microbit-pet-cat/releases/latest/download/bitty.hex) · 🖨️ [The 3D files](3d-print/) (also [on MakerWorld](https://makerworld.com/en/@lilvibecoders)) · 📺 Video coming soon
+### ⬇️ [Download Bitty's program](https://github.com/littlevibecoders/microbit-pet-cat/releases/latest/download/bitty.hex) · 🖨️ [The 3D files](3d-print/) (also [on MakerWorld](https://makerworld.com/en/models/3702515-bitty-micro-bit-v2-pet-cat-body-free-code)) · 📺 Video coming soon
 
 ![A crayon drawing of a micro:bit dressed as a white cat with pointy ears, showing a red heart, next to the words "I vibe-coded a robot pet cat just by talking to AI"](docs/images/hero.jpg)
 
@@ -114,7 +114,7 @@ went in on the first try.
 | [`3d-print/bitty_fit_test.stl`](3d-print/bitty_fit_test.stl) | A small test piece. **Print this first** (about 20 minutes) |
 | [`3d-print/bitty_cat_body.stl`](3d-print/bitty_cat_body.stl) | The cat body, 81 × 38 × 70 mm (about 1 hour) |
 
-**Got a Bambu Lab printer?** Bitty is also on [MakerWorld](https://makerworld.com/en/@lilvibecoders) with our P1S print profile
+**Got a Bambu Lab printer?** Bitty is also on [MakerWorld](https://makerworld.com/en/models/3702515-bitty-micro-bit-v2-pet-cat-body-free-code) with our P1S print profile
 (0.2 mm layers, 3 walls, no supports), so you can print it straight from Bambu Studio or the
 Bambu Handy app.
 
