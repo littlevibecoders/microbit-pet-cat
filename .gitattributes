@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.hex binary
+*.stl binary
+*.jpg binary
+*.png binary
+*.gif binary

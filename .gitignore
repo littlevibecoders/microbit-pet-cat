@@ -1,0 +1,14 @@
+# keep secrets and local stuff out of the repo
+.env
+*.key
+*.pem
+secrets*
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+node_modules/
+built/
+pxt_modules/
+# preview pictures made by 3d-print/source/render_preview.py
+3d-print/previews/
